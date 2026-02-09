@@ -7,7 +7,6 @@ export class LoginAPI
     this.loginCred= loginCred;
 
     }
-
     async Login() {
         const responseapi =await this.apicontext.post("https://rahulshettyacademy.com/api/ecom/auth/login",
                 
