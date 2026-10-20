@@ -17,6 +17,7 @@ const {test,expect, defineConfig}=require('@playwright/test')
     //await page.pause()
     const textvalue = await page.locator("#keepLoggedInLabel").textContent();
     console.log(textvalue)
+   
     await page.locator('#loginButton').click()
 
     const dropdown = await page.locator("//select[@name='usersSelector.selectedUser']")
